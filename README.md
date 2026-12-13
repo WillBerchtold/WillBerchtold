@@ -1,7 +1,7 @@
 <a href="https://willberchtold.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Will Berchtold. Public data and practical tools for community health centers. New England and remote." width="100%">
+    <img src="assets/header-light.svg" alt="Will Berchtold. Practical tools for small businesses and small teams. Rhode Island and remote." width="100%">
   </picture>
 </a>
 
@@ -14,7 +14,7 @@
   <a href="mailto:will@clinx.org">will@clinx.org</a>
 </p>
 
-I build software for the people who keep community clinics running. Since 2022 I've worked in community health in Rhode Island, in recruiting, health informatics, referrals and patient access, and the tools here grew out of that work: the records a clinic needs and can't easily find, and the small, dependable tools its staff will actually open on a Monday morning.
+I build practical tools for small businesses and small teams. I've worked in kitchens and inventory rooms, and since 2022 in health centers. In all of those places, operations can hinge on a single spreadsheet (and the one person who knows how to use it).
 
 <br>
 
@@ -42,7 +42,7 @@ Every figure links to the page it was read from, and every one is checked and da
 
 ## Also
 
-**[ReferralFinderX](https://referralfinderx.com)** is a shared directory of the specialist offices a referral team sends to, with the date and source behind every detail. It grew out of years at the referral desk.
+**[ReferralFinderX](https://referralfinderx.com)** is a shared directory of the specialist offices a referral team sends to, with the date and source behind every detail.
 
 **[Free restaurant tools](https://willberchtold.com)** for tip pools, plate costs, shift budgets and pars, from a decade-plus spent behind sushi bars and running dining rooms.
 
@@ -53,8 +53,8 @@ Every figure links to the page it was read from, and every one is checked and da
 If a manual job is swallowing your team's week (the report rebuilt every Friday, the schedule no one dares to edit), I'd be glad to hear about it. I sit with the person who does the job today, build the smallest thing that gives the hours back, and hand it over with a short, readable guide. Patient and client records never go into a public AI tool.
 
 - **Fix one painful process:** a fixed-price build, about two to three weeks.
-- **A working session on AI, done safely:** a half day, with a written plan within the week.
-- **Ongoing help:** a set number of hours each month, from someone who already knows your setup.
+- **A working session:** a half day, with a written plan within the week.
+- **Ongoing help:** I keep what I built running, plus up to four hours a month of changes.
 
 Details and prices are on **[willberchtold.com](https://willberchtold.com)**.
 
@@ -66,4 +66,4 @@ ClinX is free and will stay free. If it saves you an afternoon, you can keep it 
 
 <br>
 
-<sub>New England, and remote. I read every message myself: <a href="mailto:will@clinx.org">will@clinx.org</a></sub>
+<sub>Rhode Island, and remote. I read every message myself: <a href="mailto:will@clinx.org">will@clinx.org</a></sub>
