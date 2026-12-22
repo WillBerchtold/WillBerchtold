@@ -1,7 +1,7 @@
 <a href="https://willberchtold.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Will Berchtold. Practical tools for small businesses and small teams. Rhode Island and remote." width="100%">
+    <img src="assets/header-light.svg" alt="Will Berchtold. Practical tools for small businesses and small teams. New England and remote." width="100%">
   </picture>
 </a>
 
@@ -42,9 +42,9 @@ Every figure links to the page it was read from, and every one is checked and da
 
 ## Also
 
-**[ReferralFinderX](https://referralfinderx.com)** is a shared directory of the specialist offices a referral team sends to, with the date and source behind every detail.
+**[ReferralFinderX](https://referralfinderx.com)** is a free, open-source directory of the specialist offices a referral team sends to, with the date and source behind every detail. The code is in [referralfinderx-server](https://github.com/WillBerchtold/referralfinderx-server) and [referralfinderx-app](https://github.com/WillBerchtold/referralfinderx-app).
 
-**[Free restaurant tools](https://willberchtold.com)** for tip pools, plate costs, shift budgets and pars, from a decade-plus spent behind sushi bars and running dining rooms.
+**[Free tools](https://willberchtold.com/tools/)** that run in your browser. Three are for any office: check a workbook before you send it, line up two lists, or turn a table into one page. Five are for restaurants and stockrooms: tip pools, plate costs, shifts, the cash drawer and pars.
 
 <br>
 
@@ -66,4 +66,4 @@ ClinX is free and will stay free. If it saves you an afternoon, you can keep it 
 
 <br>
 
-<sub>Rhode Island, and remote. I read every message myself: <a href="mailto:will@clinx.org">will@clinx.org</a></sub>
+<sub>New England, and remote. I read every message myself: <a href="mailto:will@clinx.org">will@clinx.org</a></sub>
