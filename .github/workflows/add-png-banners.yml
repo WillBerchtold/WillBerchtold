@@ -1,0 +1,27 @@
+name: Add PNG banners
+on:
+  push:
+    branches: [readme-png-binary-test]
+    paths: [".github/workflows/add-png-banners.yml"]
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: readme-png-binary-test
+      - name: Decode banners
+        run: |
+          base64 -d assets/header-light.png.b64 > assets/header-light.png
+          base64 -d assets/header-dark.png.b64 > assets/header-dark.png
+          git hash-object assets/header-light.png assets/header-dark.png
+          git rm -q assets/header-light.png.b64 assets/header-dark.png.b64
+      - name: Commit banners
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/header-light.png assets/header-dark.png
+          git commit -m "Add PNG profile banners"
+          git push origin HEAD:readme-png-binary-test
