@@ -1,7 +1,7 @@
 <a href="https://willberchtold.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WillBerchtold/WillBerchtold/main/assets/header-dark.png">
-    <img src="https://raw.githubusercontent.com/WillBerchtold/WillBerchtold/main/assets/header-light.png" alt="Will Berchtold. I build tools for the rooms I have worked in. New England and remote." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/WillBerchtold/WillBerchtold@731726b8daddc9468b95c051641ccbe15332883d/assets/header-dark.png">
+    <img src="https://cdn.jsdelivr.net/gh/WillBerchtold/WillBerchtold@731726b8daddc9468b95c051641ccbe15332883d/assets/header-light.png" alt="Will Berchtold. I build tools for the rooms I have worked in. New England and remote." width="100%">
   </picture>
 </a>
 
